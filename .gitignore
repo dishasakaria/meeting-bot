@@ -1,0 +1,17 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtualenvs
+venv/
+env/
+.venv/
+
+# Streamlit
+.streamlit/
+*.streamlit/
+
+# VS Code
+.vscode/settings.json
+.DS_Store
